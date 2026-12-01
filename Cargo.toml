@@ -81,7 +81,7 @@ tokio-tungstenite = "0.30"
 
 exchange_interactions_adapters = { version = "0.19.3", path = "exchange_interactions_adapters" }
 exchange_interactions_api_generics = { version = "0.21.3", path = "exchange_interactions_api_generics" }
-exchange_interactions_methods = { version = "0.4.0", path = "exchange_interactions_methods", default-features = false }
+exchange_interactions_methods = { version = "0.4.1", path = "exchange_interactions_methods", default-features = false }
 
 [workspace.package]
 repository = "https://github.com/EV-Quant/exchange_interactions"
