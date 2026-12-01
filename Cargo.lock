@@ -871,7 +871,7 @@ dependencies = [
 
 [[package]]
 name = "exchange_interactions"
-version = "0.20.0"
+version = "0.21.0"
 dependencies = [
  "color-eyre",
  "exchange_interactions_adapters",
@@ -948,7 +948,7 @@ dependencies = [
 
 [[package]]
 name = "exchange_interactions_methods"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "ahash 0.8.12",
  "arrayvec",
