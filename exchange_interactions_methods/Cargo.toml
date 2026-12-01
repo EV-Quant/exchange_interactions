@@ -18,7 +18,7 @@ ignored = ["derive-new", "serde", "tokio", "v_utils"]
 [features]
 default = ["major", "data"]
 
-full = ["major", "data", "mexc", "kucoin", "bitflyer", "coincheck"]
+full = ["major", "data", "mexc", "kucoin", "bitflyer", "coincheck", "deribit"]
 major = ["binance", "bybit"]
 
 binance = ["exchange_interactions_adapters/binance"]
@@ -33,6 +33,8 @@ coincheck = ["exchange_interactions_adapters/coincheck"]
 kucoin = ["exchange_interactions_adapters/kucoin"]
 mexc = ["exchange_interactions_adapters/mexc"]
 data = ["dep:reqwest"]
+# public market data only; not an `Exchange`
+deribit = ["dep:reqwest"]
 
 [dependencies]
 ahash = { workspace = true, features = ["serde"] }
@@ -66,6 +68,7 @@ zip = { workspace = true, optional = true }
 [dev-dependencies]
 color-eyre.workspace = true
 insta.workspace = true
+rustls.workspace = true
 
 [lints]
 workspace = true

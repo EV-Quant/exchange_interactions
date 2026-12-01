@@ -26,7 +26,7 @@ ignored = ["color-eyre"]
 [features]
 default = ["major", "data"]
 
-full = ["major", "data", "mexc", "kucoin", "bitflyer", "coincheck"]
+full = ["major", "data", "mexc", "kucoin", "bitflyer", "coincheck", "deribit"]
 major = ["binance", "bybit"]
 
 binance = ["exchange_interactions_methods/binance"]
@@ -36,6 +36,7 @@ coincheck = ["exchange_interactions_methods/coincheck"]
 kucoin = ["exchange_interactions_methods/kucoin"]
 mexc = ["exchange_interactions_methods/mexc"]
 data = ["exchange_interactions_methods/data"]
+deribit = ["exchange_interactions_methods/deribit"]
 
 [dependencies]
 exchange_interactions_methods = { workspace = true, default-features = false }
