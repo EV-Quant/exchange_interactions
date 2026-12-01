@@ -934,6 +934,7 @@ dependencies = [
  "rand 0.10.2",
  "reqwest",
  "rstest",
+ "rustls",
  "serde",
  "serde_json",
  "serde_urlencoded",
@@ -966,6 +967,7 @@ dependencies = [
  "jiff",
  "miette",
  "reqwest",
+ "rustls",
  "secrecy",
  "serde",
  "serde_json",
@@ -2782,6 +2784,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3c54fcab019b409d04215d3a17cb438fd7fbf192ee61461f20f4fe18704bc138"
 dependencies = [
  "once_cell",
+ "ring",
  "rustls-pki-types",
  "rustls-webpki",
  "subtle",
@@ -3740,9 +3743,9 @@ dependencies = [
 
 [[package]]
 name = "trading_data_core"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ca22289584b0cd27d88ad4f4001628ef08034899b2eb9fe251c31b1c8f237185"
+checksum = "b61058ce768fd33ad81b22e9cb4690caf1e79634bf99920217383d43f5831454"
 dependencies = [
  "arrayvec",
  "derive-new",
@@ -3758,9 +3761,9 @@ dependencies = [
 
 [[package]]
 name = "trading_data_dag"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab08855ef5b5a4cd516d02a9d354f188e34aaca7dc1c21519402cecbad26f15d"
+checksum = "81fa9a31a52ebbfbbde5ef059c0e07fc8fbfeea950a5b1f8b45daad675e80998"
 dependencies = [
  "trading_data_expr",
  "trading_data_macros",
@@ -3769,18 +3772,18 @@ dependencies = [
 
 [[package]]
 name = "trading_data_expr"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2091e8a9f77db59cc0a85a91067a5918d6340d8f9fba6faa3aa77764095c590b"
+checksum = "1ee33dcd19a6f821a96399eca5e01a7215213a4b5ac469bf461d687bc023112f"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "trading_data_macros"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc5a728dddfefbde8d23c10d60f354f48fad0e75dc12cdf663a97a88b4bb1e45"
+checksum = "6b5d59c951948ed43dad790e438554bd5b150aec06aefffdd9da98684f31f827"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",

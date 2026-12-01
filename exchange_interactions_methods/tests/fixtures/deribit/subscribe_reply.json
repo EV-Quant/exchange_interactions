@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"result":["trades.option.BTC.100ms","trades.BTC-PERPETUAL.100ms","ticker.BTC-2DEC26-58500-P.100ms","ticker.BTC-2DEC26-58500-C.100ms","ticker.BTC-2DEC26-58000-P.100ms","ticker.BTC-2DEC26-58000-C.100ms","deribit_price_index.btc_usd"],"usIn":1796148416302108,"usOut":1796148416302790,"usDiff":682,"testnet":false}

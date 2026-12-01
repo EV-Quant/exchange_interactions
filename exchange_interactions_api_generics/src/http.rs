@@ -612,6 +612,7 @@ mod tests {
 
 	#[tokio::test]
 	async fn banned_bucket_short_circuits_then_recovers() {
+		let _ = rustls::crypto::ring::default_provider().install_default(); // Err: another test in this process installed it first
 		let mut client = Client::default();
 		client.config.retry.max_retries = 0; // fail fast once the gate is passed
 		let handler = BanHandler {

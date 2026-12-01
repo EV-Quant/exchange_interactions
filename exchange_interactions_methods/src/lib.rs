@@ -61,6 +61,9 @@ pub mod binance;
 #[cfg(feature = "bybit")]
 #[cfg_attr(docsrs, doc(cfg(feature = "bybit")))]
 pub mod bybit;
+#[cfg(feature = "deribit")]
+#[cfg_attr(docsrs, doc(cfg(feature = "deribit")))]
+pub mod deribit;
 #[cfg(feature = "kucoin")]
 #[cfg_attr(docsrs, doc(cfg(feature = "kucoin")))]
 pub mod kucoin;

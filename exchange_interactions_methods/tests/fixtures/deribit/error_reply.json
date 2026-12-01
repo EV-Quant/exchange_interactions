@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":5,"error":{"code":-32602,"data":{"reason":"invalid currency","param":"currency"},"message":"Invalid params"},"usIn":1796149139848701,"usOut":1796149139848844,"usDiff":143,"testnet":false}
