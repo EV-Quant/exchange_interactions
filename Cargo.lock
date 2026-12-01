@@ -3740,9 +3740,9 @@ dependencies = [
 
 [[package]]
 name = "trading_data_core"
-version = "0.5.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b4dd63d4864456d94624a12a92031f9754e76ac44890df1e9daedd9a2e33c060"
+checksum = "ca22289584b0cd27d88ad4f4001628ef08034899b2eb9fe251c31b1c8f237185"
 dependencies = [
  "arrayvec",
  "derive-new",
@@ -3758,9 +3758,9 @@ dependencies = [
 
 [[package]]
 name = "trading_data_dag"
-version = "0.5.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2a58926c85852ac806a03bd44c934b62e0ff5d8ffaed6608addc77053df237f2"
+checksum = "ab08855ef5b5a4cd516d02a9d354f188e34aaca7dc1c21519402cecbad26f15d"
 dependencies = [
  "trading_data_expr",
  "trading_data_macros",
@@ -3769,18 +3769,18 @@ dependencies = [
 
 [[package]]
 name = "trading_data_expr"
-version = "0.5.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a00233df239d6d760cd2a4a4e8fead3d946f924ebd872a6c8679b90bdbabee13"
+checksum = "2091e8a9f77db59cc0a85a91067a5918d6340d8f9fba6faa3aa77764095c590b"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "trading_data_macros"
-version = "0.5.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b8ffa83fd42a1c87d604eb8c04267434ab2c449dec67d50b808723b598cbba19"
+checksum = "dc5a728dddfefbde8d23c10d60f354f48fad0e75dc12cdf663a97a88b4bb1e45"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -4569,3 +4569,7 @@ dependencies = [
  "cc",
  "pkg-config",
 ]
+
+[[patch.unused]]
+name = "exec_viz"
+version = "0.3.0"
