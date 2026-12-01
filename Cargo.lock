@@ -4569,7 +4569,3 @@ dependencies = [
  "cc",
  "pkg-config",
 ]
-
-[[patch.unused]]
-name = "exec_viz"
-version = "0.3.0"
